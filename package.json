@@ -18,7 +18,10 @@
     "postcss": "^8.5.4",
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
-    "tailwindcss": "^4.1.8"
+    "react-hot-toast": "^2.6.0",
+    "resend": "^6.2.0",
+    "tailwindcss": "^4.1.8",
+    "typewriter-effect": "^2.22.0"
   },
   "description": "This is a base project for easy web creator.",
   "main": "index.js",

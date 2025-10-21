@@ -1,6 +1,9 @@
 const config = {
-    plugins: {
-      "@tailwindcss/postcss": {},
-    },
-  };
-  export default config;
+  plugins: {
+    "@tailwindcss/postcss": {},
+  },
+ theme: {
+     
+  },
+};
+export default config;
